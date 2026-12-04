@@ -1,6 +1,6 @@
 # Tare — Privacy Policy
 
-**Last updated: 26 October 2026**
+**Last updated: 4 December 2026**
 
 Tare is a personal finance app for iPhone. This policy says what
 happens to your information, in plain words. Where the answer is "nothing leaves
@@ -26,6 +26,8 @@ detecting a recurring charge and writing advice all run **on your iPhone**. None
   receipt stays on the device you saved it on: Tare does not upload it, and does not
   sync it to your other devices. Like everything an app keeps on your device, it
   is part of that device's backup if you make one (see *Your device's backup*).
+  If you choose a folder for receipt pictures, a copy also goes there (see *A
+  folder for your receipt pictures*).
 - **Finding receipts in your photo library** is optional and off by default. When
   you turn it on, Tare looks at photos on that device only. It keeps a list of the
   photos that looked like receipts, with what became of each and when, and a
@@ -48,8 +50,8 @@ detecting a recurring charge and writing advice all run **on your iPhone**. None
   the sheet's name and the transfer column, are kept as the file has them. This
   is done to text, not to the photograph: the picture Tare keeps shows the
   receipt as it was photographed, so if the paper shows a full card number, so
-  does the picture. Tare does not scan text you type yourself, such as a note
-  you write.
+  does the picture — and so does its copy, if you chose a folder for receipt
+  pictures. Tare does not scan text you type yourself, such as a note you write.
 
 ## Copies of your ledger on your device
 
@@ -75,6 +77,32 @@ your whole ledger on that device first. If it cannot save the copy, it does not 
   ledger together with the receipt photographs kept on that device, as one file
   you save wherever you choose. Tare sends it nowhere itself. Tare cannot yet
   read a copy back in; that is still to be built.
+
+## A folder for your receipt pictures
+
+This is optional and off until you choose a folder in Settings › Receipt
+Pictures. Once you do:
+
+- **Tare saves a copy of each receipt photograph you keep into that folder**,
+  in a folder for its month, named by the receipt's date, shop, amount and
+  currency — for example `2026-12/2026-12-03 Shell 38.12 USD.jpg`. Copy Existing
+  Pictures does the same for photographs already kept on the device.
+- **The copy is the picture Tare keeps**: turned upright and saved again, so it
+  carries none of the details a camera records, such as where and when the
+  photo was taken.
+- **Wherever the folder is — iCloud Drive, Google Drive, OneDrive, or another
+  place the Files app reaches — that service stores and syncs the copies under
+  its own terms.** Tare itself sends nothing anywhere: it saves a file into the
+  folder you chose, and the service does the rest. Tare does not encrypt the
+  copies end to end; whether they are encrypted is up to that service (iCloud
+  Drive is end-to-end encrypted only when Advanced Data Protection is on). Anyone
+  who can see that folder can see the pictures and their names.
+- **Tare never deletes or renames a file in that folder.** Editing a transaction
+  does not rename its picture, and deleting a transaction, Stop Saving or Delete
+  all data leaves the copies where they are. They are yours to keep or delete.
+- **Tare keeps a list on the device** of which receipts it has copied and the
+  names it gave them, so that it does not copy one twice. The list does not sync
+  and is left out of the device's backup; Stop Saving and Delete all data clear it.
 
 ## Sync through your own iCloud
 
@@ -179,10 +207,11 @@ device.
   whether or not a transaction still names it — and none kept on your other
   devices; run it on each device whose photographs you want removed.
   Deleting the Tare app from an iPhone removes the photographs it kept
-  there. It also removes the copies of your ledger kept on this device (see
+  there, but not the copies in a folder you chose for receipt pictures. It also removes the copies of your ledger kept on this device (see
   *Copies of your ledger on your device*) and clears the diagnostics record
   (below) and the import totals kept on this device. A file you saved with
-  Export everything or Export as CSV is yours and is not touched.
+  Export everything or Export as CSV is yours and is not touched, and nor are
+  the copies in a folder you chose for receipt pictures.
   Delete all data does not touch an account on our servers.
 - Signing out of iCloud on a device, or turning iCloud off for Tare in the
   device's settings, removes Tare's synced copy of your ledger from that
